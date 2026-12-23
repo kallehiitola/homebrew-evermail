@@ -7,8 +7,7 @@ Official Homebrew tap for open-source email archive utilities maintained by [Eve
 Open, search and read multi-gigabyte MBOX files and Google Takeout ZIPs offline, and check Outlook `.pst` and `.ost` files:
 
 ```sh
-brew tap kallehiitola/evermail
-brew install pst-mbox-inspect
+brew install kallehiitola/evermail/pst-mbox-inspect
 ```
 
 Run it on any archive:
