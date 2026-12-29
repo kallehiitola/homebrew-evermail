@@ -2,20 +2,20 @@
 
 Official Homebrew tap for open-source email archive utilities maintained by [Evermail](https://www.evermail.ai/?utm_source=github-homebrew-tap).
 
-## Install `pst-mbox-inspect`
+## Install `pst-mbox-viewer`
 
-Open, search and read multi-gigabyte MBOX files and Google Takeout ZIPs offline, and check Outlook `.pst` and `.ost` files:
-
-```sh
-brew install kallehiitola/evermail/pst-mbox-inspect
-```
-
-Run it on any archive:
+Open, search and read Outlook PST and OST files, multi-gigabyte MBOX files and Google Takeout ZIPs on your own computer, without Outlook:
 
 ```sh
-pst-mbox-inspect --search "invoice acme" "All mail Including Spam and Trash.mbox"
-pst-mbox-inspect --list takeout.zip
-pst-mbox-inspect archive.pst
+brew install kallehiitola/evermail/pst-mbox-viewer
 ```
+
+```sh
+pst-mbox-viewer --search "invoice acme" archive.pst
+pst-mbox-viewer --search "invoice acme" "All mail Including Spam and Trash.mbox"
+pst-mbox-viewer --list takeout.zip
+```
+
+It was called `pst-mbox-inspect` until version 0.3.0.
 
 Need browser-based full-text search or Claude MCP access for multi-gigabyte PST/MBOX archives without Outlook? See [How to open a large PST file without Outlook](https://www.evermail.ai/guides/open-large-pst-file?utm_source=github-homebrew-tap) and [How to open a PST file on Mac without Outlook](https://www.evermail.ai/guides/open-pst-file-on-mac?utm_source=github-homebrew-tap).
