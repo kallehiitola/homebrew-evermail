@@ -1,8 +1,8 @@
 class PstMboxViewer < Formula
   desc "Open, search and read large PST, OST and MBOX files without Outlook"
   homepage "https://github.com/kallehiitola/pst-mbox-viewer"
-  url "https://github.com/kallehiitola/pst-mbox-viewer/archive/refs/tags/v0.6.0.tar.gz"
-  sha256 "9f903b39d3ef1566716fce7c9ed3d50c099c7b8dd2a0f3c094155e5018e7f29c"
+  url "https://github.com/kallehiitola/pst-mbox-viewer/archive/refs/tags/v0.6.1.tar.gz"
+  sha256 "e9673dd546e6aa69cde3f0ef8329f596e8e8f464a6b5ce834d58f9e390f34a25"
   license "MIT"
 
   depends_on "libpst"
